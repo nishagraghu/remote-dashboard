@@ -1,0 +1,21 @@
+version: 1
+applications:
+  - appRoot: packages/remote-dashboard
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - npm install --prefix ../shared
+            - npm run build --prefix ../shared
+            - npm ci
+        build:
+          commands:
+            - npm run build
+      artifacts:
+        baseDirectory: dist
+        files:
+          - '**/*'
+      cache:
+        paths:
+          - node_modules/**/*
+          - ../shared/node_modules/**/*
