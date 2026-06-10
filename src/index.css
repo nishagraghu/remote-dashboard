@@ -1,0 +1,46 @@
+@import "@nishag619/glass-ui/styles.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 220 90% 56%;
+    --radius: 0.5rem;
+    --glass-opacity: 0.05;
+    --glass-blur: 16px;
+    --glass-saturation: 180%;
+    --glass-border-opacity: 0.1;
+    --glass-shadow-opacity: 0.05;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: transparent;
+    color: hsl(var(--foreground));
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+}
